@@ -4,20 +4,20 @@ El siguiente diagrama describe el flujo algorítmico y lógico del sistema desde
 
 ```mermaid
 graph TD
-    A([Inicio: Instanciar HistorialClinico]) --> B[Crear Registros de Pacientes <br><i>RegistroSignosVitales</i>]
-    B --> C[Insertar Pacientes en el Arreglo <br><i>ingresarPaciente()</i>]
+    A([Inicio: Instanciar HistorialClinico]) --> B[Crear Registros de Pacientes RegistroSignosVitales]
+    B --> C[Insertar Pacientes en el Arreglo ingresarPaciente]
     C --> D[¿El arreglo tiene espacio y el dato no es nulo?]
     D -- No --> E[Retornar False / Evitar Desbordamiento]
     D -- Sí --> F[Almacenar en Arreglo e Incrementar Contador]
-    F --> G[Invocar Algoritmo de Validación <br><i>procesarYValidarAlertas()</i>]
+    F --> G[Invocar Algoritmo de Validacion procesarYValidarAlertas]
     G --> H[Recorrer Arreglo desde i=0 hasta i < contador]
     H --> I[¿Faltan datos obligatorios ID o Nombre?]
     I -- Sí --> J[Activar Bandera: requiereAlerta = true]
-    I -- No --> K[¿Temperatura fuera de rango? <br>35.0°C a 38.5°C]
+    I -- No --> K[¿Temperatura fuera de rango? 35.0C a 38.5C]
     K -- Sí --> J
-    K -- No --> L[¿Ritmo Cardiaco fuera de rango? <br>50 a 120 lpm]
+    K -- No --> L[¿Ritmo Cardiaco fuera de rango? 50 a 120 lpm]
     L -- Sí --> J
-    L -- No --> M[¿Carácter de Estado Clínico inválido? <br>Diferente de E, C, O]
+    L -- No --> M[¿Caracter de Estado Clinico invalido? Diferente de E, C, O]
     M -- Sí --> J
     M -- No --> N[Mantener Bandera: requiereAlerta = false]
     J --> O[¿Hay más pacientes en el arreglo?]
@@ -34,6 +34,5 @@ graph TD
 
 
 
-<FollowUp>
-Entra al enlace de **`Tarea3Estructuras`** [1] que te aparece a la izquierda y avísame si pudiste abrir el editor del **README** para pegar el flujo.
-</FollowUp>
+
+
